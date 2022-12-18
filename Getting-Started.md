@@ -39,3 +39,10 @@ The visual interface for Typewriter allows you to easily configure and manage yo
 Once opened, you can use the visual interface to create and configure quests, NPC dialogues, and more. The interface also allows you to view and edit your server's existing player interactions.
 
 ## First interaction
+Let's create our first interaction. Our example interaction will look like this:
+
+1. The player clicks on a flower.
+2. A chat dialogue is opened and the player is given three options.
+  - Looking at the flower
+  - Smelling the flower
+  - And touching the flower
