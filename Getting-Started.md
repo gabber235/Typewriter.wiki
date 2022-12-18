@@ -33,7 +33,7 @@ The visual interface for Typewriter allows you to easily configure and manage yo
 5. Click "Choose" to let Typewriter work in that directory.
 
 
-<img src="https://user-images.githubusercontent.com/16163838/208290394-d9f3eb0f-2c8b-4d4b-a406-0f51678988e8.png" width="400">
+<img src="assets/getting-started/typewriter-open-directory.png" width="400">
 
 
 Once opened, you can use the visual interface to create and configure quests, NPC dialogues, and more. The interface also allows you to view and edit your server's existing player interactions.
@@ -43,6 +43,13 @@ Let's create our first interaction. Our example interaction will look like this:
 
 1. The player clicks on a flower.
 2. A chat dialogue is opened and the player is given three options.
-  - Looking at the flower
-  - Smelling the flower
-  - And touching the flower
+   - Looking at the flower
+   - Smelling the flower
+   - And touching the flower
+3. All options lead to some dialogue. But some behavoir changes depending on the option.
+   - Looking at the flower will have different dialogue the second time.
+   - Smelling the flower will have simple dialogue.
+   - Touching the flower will give the player a flower one time.
+
+
+  
