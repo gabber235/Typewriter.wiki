@@ -1,0 +1,41 @@
+# Getting Started with Typewriter
+
+## Installing the Plugin
+
+To install the Typewriter plugin on your spigot Minecraft server, follow these steps:
+
+1. Download the plugin from [here](#download-link).
+2. Place the downloaded .jar file in your server's `plugins` folder.
+3. Restart your server to complete the installation.
+
+### Basic Adapter
+The basic adapter contains the base entries for any server.
+
+To install the basic adapter (or any for that matter), follow these steps:
+
+1. Download the `BasicAdapter.jar` file from [here](#adapter-download-link).
+2. Place it in the `server/plugins/Typewriter/adapters` folder.
+3. Restart your server to complete the installation.
+
+#### Pre-Made Adapters
+
+In addition to the basic adapter, Typewriter also offers several pre-made adapters that can be easily installed and configured. For a list of available adapters and instructions on how to install them, see [here](#adapters-link).
+
+
+# Installing the Visual Interface
+
+The visual interface for Typewriter allows you to easily configure and manage your player interactions without the need for complex coding. To install the visual interface, follow these steps:
+
+1. Download the application from [here](#download-link).
+2. Install the application on your computer.
+3. Open the application.
+4. In the application, click on the "Open Typewriter Directory" and navigate to your local plugin folder of typewriter. `.../server/plugins/Typewriter`
+5. Click "Choose" to let Typewriter work in that directory.
+
+
+<img src="https://user-images.githubusercontent.com/16163838/208290394-d9f3eb0f-2c8b-4d4b-a406-0f51678988e8.png" width="400">
+
+
+Once opened, you can use the visual interface to create and configure quests, NPC dialogues, and more. The interface also allows you to view and edit your server's existing player interactions.
+
+## First interaction
