@@ -171,4 +171,5 @@ When you publish the changes. In the game it should look something like this:
 
 Now that you have completed the first interaction, try to create a new interaction. Think of a story you want to tell, and try to create it in Typewriter. If you are stuck, you can always ask for help on our [Discord](https://discord.gg/HtbKyuDDBw). Or if you have any suggestions feel free to reach out!
 
+---
 <b id="f1">[1]:</b> This requires the permission `typewriter.connect` [↩](#a1)
