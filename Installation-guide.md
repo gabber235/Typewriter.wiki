@@ -69,4 +69,4 @@ Once opened, you can use the web panel to create and configure quests, NPC dialo
 
 
 ## What's Next?
-Try to create your first interaction by following the [First Interaction](First-interaction.md) guide. If you have any questions, feel free to ask them in the [Discord](https://discord.gg/HtbKyuDDBw).
+Try to create your first interaction by following the [First Interaction](First-interaction) guide. If you have any questions, feel free to ask them in the [Discord](https://discord.gg/HtbKyuDDBw).

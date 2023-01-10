@@ -1,6 +1,6 @@
 # First interaction
 
-In this guide we will create our first interaction. If you haven't installed Typewriter yet, please follow the [Installation Guide](Installation-guide.md) first.
+In this guide we will create our first interaction. If you haven't installed Typewriter yet, please follow the [Installation Guide](Installation-guide) first.
 
 > This guide uses the [Basic Adapter](#basic-adapter), hence it must be installed before following this guide.
 
@@ -20,7 +20,7 @@ If at any point you get stuck, feel free to ask for help on our [Discord](https:
 
 ## Opening the Web Panel
 Before we begin creating our interaction, we need to open the web panel. 
-To do this, run `/typewriter connect`[^1] in game. Then clicking the link that is given to you.
+To do this, run `/typewriter connect`<sup id="a1">[1](#f1)</sup> in game. Then clicking the link that is given to you.
 
 <img src="assets/first-interaction/connect-command.gif">
 <img src="assets/first-interaction/connect-book.png" width="200px">
@@ -171,4 +171,4 @@ When you publish the changes. In the game it should look something like this:
 
 Now that you have completed the first interaction, try to create a new interaction. Think of a story you want to tell, and try to create it in Typewriter. If you are stuck, you can always ask for help on our [Discord](https://discord.gg/HtbKyuDDBw). Or if you have any suggestions feel free to reach out!
 
-[^1]: This requires the permission `typewriter.connect`
+<b id="f1">[1]:</b> This requires the permission `typewriter.connect` [↩](#a1)
