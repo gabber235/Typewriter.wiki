@@ -9,7 +9,7 @@
 
 To install the Typewriter plugin on your paper spigot Minecraft server, follow these steps:
 
-1. Download the plugin from [here](#download-link).
+1. Download the plugin from [here](https://github.com/gabber235/TypeWriter/releases).
 2. Place the downloaded .jar file in your server's `plugins` folder.
 3. Restart your server to complete the installation.
 
@@ -18,13 +18,13 @@ The basic adapter contains the base entries for any server.
 
 To install the basic adapter (or any for that matter), follow these steps:
 
-1. Download the `BasicAdapter.jar` file from [here](#adapter-download-link).
+1. Download the `BasicAdapter.jar` file from [here](https://github.com/gabber235/TypeWriter/releases).
 2. Place it in the `server/plugins/Typewriter/adapters` folder.
 3. Restart your server to complete the installation.
 
 #### Pre-Made Adapters
 
-In addition to the basic adapter, Typewriter also offers several pre-made adapters that can be easily installed and configured. For a list of available adapters and instructions on how to install them, see [here](#adapters-link).
+In addition to the basic adapter, Typewriter also offers several pre-made adapters that can be easily installed and configured. For a list of available adapters and instructions on how to install them, see [here](Pre-made-adapters).
 
 
 ## Installing the Web Panel

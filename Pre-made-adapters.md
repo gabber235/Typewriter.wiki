@@ -2,5 +2,4 @@
 
 | Adapter Name      | Description                             | Download Link                |
 |-------------------|-----------------------------------------|------------------------------|
-| SuperiorSkyblock2 | A modern Skyblock core                | [Download](link_to_download) |
-| Citizens          | A plugin for adding NPCs to your server | [Download](link_to_download) |
+| Basic Adapter | Contains essential building blocks for every server| [Download](https://github.com/gabber235/TypeWriter/releases) |

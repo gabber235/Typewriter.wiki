@@ -2,7 +2,7 @@
 
 In this guide we will create our first interaction. If you haven't installed Typewriter yet, please follow the [Installation Guide](Installation-guide) first.
 
-> This guide uses the [Basic Adapter](#basic-adapter), hence it must be installed before following this guide.
+> This guide uses the [Basic Adapter](Pre-made-adapters), hence it must be installed before following this guide.
 
 Let's create our first interaction. Our example interaction will look like this:
 
