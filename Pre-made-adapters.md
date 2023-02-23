@@ -1,5 +1,1 @@
-# Pre-made adapters
-
-| Adapter Name      | Description                             | Download Link                |
-|-------------------|-----------------------------------------|------------------------------|
-| Basic Adapter | Contains essential building blocks for every server| [Download](https://github.com/gabber235/TypeWriter/releases) |
+Refer to the new [Documentation Website](https://gabber235.github.io/TypeWriter/docs/pre-made-adapters).

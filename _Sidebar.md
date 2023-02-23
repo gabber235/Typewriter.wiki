@@ -1,14 +1,9 @@
 # Overview
-[Home](home)
+[Home](https://gabber235.github.io/TypeWriter/docs/home)
 
-[Installation Guide](installation-guide)
+[Installation Guide](https://gabber235.github.io/TypeWriter/docs/installation-guide)
 
-[First Interaction](first-interaction)
+[First Interaction](https://gabber235.github.io/TypeWriter/docs/first-interaction)
   
 # Adapters
-[Pre Made Adapters](pre-made-adapters)
-
-[home]: Home
-[installation-guide]: Installation-guide
-[first-interaction]: First-interaction
-[pre-made-adapters]: Pre-made-adapters
+[Pre Made Adapters](https://gabber235.github.io/TypeWriter/docs/pre-made-adapters)
