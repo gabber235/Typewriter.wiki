@@ -1,1 +1,1 @@
-# The wiki is located on an external site.
+The wiki is located on an external site.
