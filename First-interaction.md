@@ -1,1 +1,0 @@
-Refer to the new [Documentation Website](https://gabber235.github.io/TypeWriter/docs/first-interaction).
