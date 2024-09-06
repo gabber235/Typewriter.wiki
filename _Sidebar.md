@@ -1,9 +1,6 @@
 # Overview
 [Home](https://gabber235.github.io/TypeWriter/docs/home)
 
-[Installation Guide](https://gabber235.github.io/TypeWriter/docs/installation-guide)
+[Installation Guide](https://docs.typewritermc.com/docs/getting-started/installation)
 
-[First Interaction](https://gabber235.github.io/TypeWriter/docs/first-interaction)
-  
-# Adapters
-[Pre Made Adapters](https://gabber235.github.io/TypeWriter/docs/pre-made-adapters)
+[First Interaction](https://docs.typewritermc.com/docs/creating-stories/interactions)
